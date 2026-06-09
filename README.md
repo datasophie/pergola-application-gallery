@@ -28,7 +28,7 @@ Choose an application you are interested in or similar to what you're building a
 ## Applications
 
 <h3>
-    <img src="https://github.com/withastro.png?size=24" width="24" height="24" alt="Astro" style="vertical-align:middle;" />
+    <img src="https://github.com/withastro.png?size=48" width="24" height="24" alt="Astro" style="vertical-align:middle;" />
     Astro
 </h3>
 
@@ -63,7 +63,7 @@ Useful for:
 ---
 
 <h3>
-    <img src="https://github.com/NousResearch.png?size=24" width="24" height="24" alt="Hermes" style="vertical-align:middle;" />
+    <img src="https://github.com/NousResearch.png?size=48" width="24" height="24" alt="Hermes" style="vertical-align:middle;" />
     Hermes
 </h3>
 
@@ -80,7 +80,7 @@ Useful for:
 ---
 
 <h3>
-    <img src="https://github.com/RightNow-AI.png?size=24" width="24" height="24" alt="OpenFang" style="vertical-align:middle;" />
+    <img src="https://github.com/RightNow-AI.png?size=48" width="24" height="24" alt="OpenFang" style="vertical-align:middle;" />
     OpenFang
 </h3>
 
@@ -97,7 +97,7 @@ Useful for:
 ---
 
 <h3>
-    <img src="https://github.com/TriliumNext.png?size=24" width="24" height="24" alt="Trilium" style="vertical-align:middle;" />
+    <img src="https://github.com/TriliumNext.png?size=48" width="24" height="24" alt="Trilium" style="vertical-align:middle;" />
     Trilium
 </h3>
 

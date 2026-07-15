@@ -22,6 +22,7 @@ Choose an application you are interested in or similar to what you're building a
 | Hermes              | A self-improving AI agent                                  | https://github.com/datasophie/hermes-pergola     |
 | OpenFang            | An agent operating system                                  | https://github.com/datasophie/openfang-pergola   |
 | Trilium             | Self-hosted knowledge management and note-taking platform  | https://github.com/datasophie/trilium-pergola    |
+| Umami               | Web analytics platform that respects user privacy          | https://github.com/datasophie/umami-pergola      |
 
 ---
 
@@ -110,6 +111,23 @@ Useful for:
 * Knowledge hubs
 
 **Repository:** https://github.com/datasophie/trilium-pergola
+
+---
+
+<h3>
+    <img src="https://docs.umami.is/favicon-32x32.png" width="24" height="24" alt="Umami" style="vertical-align:middle;" />
+    Umami
+</h3>
+
+Self-host Umami, an open-source web analytics platform that respects user privacy, on your own environment, your own data.
+
+Useful for:
+
+* Web site analytics, like pageviews, visitors, session duration
+* Track events, i.e. button clicks, form submissions
+* Marketing insights, campaign tracking, funnels, user journeys, retention analysis
+
+**Repository:** https://github.com/datasophie/umami-pergola
 
 ---
 

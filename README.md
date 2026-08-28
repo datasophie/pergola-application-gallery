@@ -21,6 +21,7 @@ Choose an application you are interested in or similar to what you're building a
 | Docusaurus          | Documentation and Blogging framework powered by Docusaurus | https://github.com/datasophie/docusaurus-pergola |
 | Hermes              | A self-improving AI agent                                  | https://github.com/datasophie/hermes-pergola     |
 | OpenFang            | An agent operating system                                  | https://github.com/datasophie/openfang-pergola   |
+| TimeTagger          | Privacy-focused time tracker                               | https://github.com/SebSchroen/pergola-timetagger |
 | Trilium             | Self-hosted knowledge management and note-taking platform  | https://github.com/datasophie/trilium-pergola    |
 | Umami               | Web analytics platform that respects user privacy          | https://github.com/datasophie/umami-pergola      |
 
@@ -94,6 +95,23 @@ Useful for:
 * Running in an isolated environment, disposable any time
 
 **Repository:** https://github.com/datasophie/openfang-pergola
+
+---
+
+<h3>
+    <img src="https://timetagger.app/timetagger192_sf.png" width="24" height="24" alt="TimeTagger" style="vertical-align:middle;" />
+    TimeTagger
+</h3>
+
+A deployment example for TimeTagger, an open-source time tracker that keeps you in full control of your time-tracking data.
+
+Useful for:
+
+* Tracking working hours and billable time
+* Interactive time reports and analytics
+* Keyboard-driven, self-hosted productivity tooling
+
+**Repository:** https://github.com/SebSchroen/pergola-timetagger
 
 ---
 
